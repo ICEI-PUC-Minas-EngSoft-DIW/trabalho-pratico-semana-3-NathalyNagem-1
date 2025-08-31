@@ -8,17 +8,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Nathaly Nagem Araújo
+- Matricula: 897495
+- Proposta de projeto escolhida: Pessoas e Produções (Autores e livros)
+- Breve descrição sobre seu projeto: Um site onde as pessoas poderiam entrar para saber mais sobre seus escritores e suas obras literárias favoritas.
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Print wireframe](public/wireframe.png)
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Print home-page](public/home-page.png)
